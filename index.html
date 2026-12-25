@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ben 10 — Aventura no Mundo Aberto</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-shell">
+    <header class="topbar">
+      <div><span class="logo">BEN <b>10</b></span><span class="subtitle">AVENTURA NO MUNDO ABERTO</span></div>
+      <div class="top-stats"><span id="mission">Missão: explore a cidade</span><span id="enemy-count">Inimigos: 0</span></div>
+    </header>
+    <main class="game-layout">
+      <section class="viewport">
+        <canvas id="game" width="960" height="600" aria-label="Jogo Ben 10"></canvas>
+        <div class="hud">
+          <div class="health-box"><span>VIDA</span><div class="bar"><i id="health-fill"></i></div></div>
+          <div class="alien-box"><span id="form-name">BEN — HUMANO</span><strong id="power-name">Omnitrix carregado</strong></div>
+          <div class="energy-box"><span>ENERGIA</span><div class="bar energy"><i id="energy-fill"></i></div></div>
+        </div>
+        <div id="toast" class="toast">Explore a cidade e enfrente os inimigos!</div>
+        <div class="mobile-controls">
+          <div class="dpad">
+            <button data-key="w">▲</button><div><button data-key="a">◀</button><button data-key="s">▼</button><button data-key="d">▶</button></div>
+          </div>
+          <div class="mobile-actions"><button id="mobile-attack">ATAQUE</button><button id="mobile-special">PODER</button></div>
+        </div>
+      </section>
+      <aside class="side-panel">
+        <h2>OMNITRIX</h2>
+        <p class="hint">Escolha uma transformação</p>
+        <div class="forms">
+          <button class="form-btn active" data-form="ben"><span class="symbol">B</span><span><b>Ben</b><small>Humano • equilibrado</small></span><kbd>0</kbd></button>
+          <button class="form-btn" data-form="fourarms"><span class="symbol red">4</span><span><b>Quatro Braços</b><small>Força • golpe pesado</small></span><kbd>1</kbd></button>
+          <button class="form-btn" data-form="xlr8"><span class="symbol blue">X</span><span><b>XL8</b><small>Velocidade • investida</small></span><kbd>2</kbd></button>
+          <button class="form-btn" data-form="diamondhead"><span class="symbol cyan">◆</span><span><b>Diamante</b><small>Defesa • estilhaços</small></span><kbd>3</kbd></button>
+          <button class="form-btn" data-form="humungousaur"><span class="symbol orange">M</span><span><b>Mossauro</b><small>Gigante • impacto</small></span><kbd>4</kbd></button>
+          <button class="form-btn" data-form="armored"><span class="symbol gold">4+</span><span><b>Quatro Braços Blindado</b><small>Armadura • super impacto</small></span><kbd>5</kbd></button>
+          <button class="form-btn" data-form="kevin"><span class="symbol purple">K</span><span><b>Kevin</b><small>Absorção • escudo e soco</small></span><kbd>6</kbd></button>
+        </div>
+        <div class="panel-divider"></div>
+        <h3>CONTROLES</h3>
+        <ul class="controls">
+          <li><kbd>W A S D</kbd> ou setas — mover</li>
+          <li><kbd>ESPAÇO</kbd> — ataque</li>
+          <li><kbd>J</kbd> — poder especial</li>
+          <li><kbd>1–6</kbd> — transformações</li>
+          <li><kbd>E</kbd> — interagir / missão</li>
+        </ul>
+        <div class="objective"><b>OBJETIVO</b><p>Derrote os inimigos espalhados pela cidade. Colete os núcleos verdes para recuperar energia.</p></div>
+        <button id="restart" class="restart">REINICIAR JOGO</button>
+      </aside>
+    </main>
+    <footer>Protótipo em HTML, CSS e JavaScript • Mundo aberto em visão de cima • Feito para jogar no navegador</footer>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+BEN 10 — AVENTURA NO MUNDO ABERTO
+
+Como jogar:
+1. Extraia a pasta/arquivo ZIP.
+2. Abra index.html no navegador (Chrome, Edge ou Firefox).
+3. Use WASD ou setas para andar; Espaço para atacar; J para poder especial.
+4. Teclas 1 a 6 escolhem as formas; 0 volta ao Ben.
+5. No celular, use os botões na tela.
+
+Arquivos:
+- index.html: estrutura do jogo
+- style.css: visual e interface responsiva
+- game.js: mapa, personagem, inimigos, poderes e controles
+
+É um protótipo 2D em visão superior, sem bibliotecas externas. Os personagens são representações gráficas simples desenhadas no Canvas; não contém artes oficiais ou áudio.
